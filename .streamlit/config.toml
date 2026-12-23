@@ -1,0 +1,21 @@
+[server]
+# Streamlit listens on every network interface by default. Emails should stay on this computer.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# A traceback in the page could show parts of someone's email.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF2F7"
+textColor = "#1C2733"
+borderColor = "#C3CFDB"
+baseRadius = "4px"
+showWidgetBorder = true
